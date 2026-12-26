@@ -1,0 +1,56 @@
+{
+  "timezone": "Asia/Riyadh",
+  "matches": [
+    {
+      "id": "spl-1",
+      "league": "الدوري السعودي",
+      "status": "live",
+      "kickoff_ksa": "2026-12-26T20:00:00+03:00",
+      "home": {
+        "name": "الهلال",
+        "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/5/5c/Al_Hilal_SFC_logo.svg/120px-Al_Hilal_SFC_logo.svg.png",
+        "score": 2
+      },
+      "away": {
+        "name": "الاتحاد",
+        "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/0/0a/Al-Ittihad_Club_%28Saudi_Arabia%29_logo.svg/120px-Al-Ittihad_Club_%28Saudi_Arabia%29_logo.svg.png",
+        "score": 1
+      },
+      "watch_url": "watch.html?match=spl-1"
+    },
+    {
+      "id": "ucl-1",
+      "league": "دوري أبطال أوروبا",
+      "status": "upcoming",
+      "kickoff_ksa": "2026-12-26T23:00:00+03:00",
+      "home": {
+        "name": "ريال مدريد",
+        "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/5/56/Real_Madrid_CF.svg/120px-Real_Madrid_CF.svg.png",
+        "score": null
+      },
+      "away": {
+        "name": "بايرن ميونخ",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/FC_Bayern_M%C3%BCnchen_logo_%282017%29.svg/120px-FC_Bayern_M%C3%BCnchen_logo_%282017%29.svg.png",
+        "score": null
+      },
+      "watch_url": "watch.html?match=ucl-1"
+    },
+    {
+      "id": "epl-1",
+      "league": "الدوري الإنجليزي الممتاز",
+      "status": "finished",
+      "kickoff_ksa": "2026-12-26T17:30:00+03:00",
+      "home": {
+        "name": "أرسنال",
+        "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/5/53/Arsenal_FC.svg/120px-Arsenal_FC.svg.png",
+        "score": 3
+      },
+      "away": {
+        "name": "ليفربول",
+        "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/0/0c/Liverpool_FC.svg/120px-Liverpool_FC.svg.png",
+        "score": 1
+      },
+      "watch_url": "watch.html?match=epl-1"
+    }
+  ]
+}

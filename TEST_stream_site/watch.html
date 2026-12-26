@@ -1,4 +1,42 @@
-<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#080e19"><title>AURA LIVE | البث المباشر</title><link rel="stylesheet" href="style.css"></head><body>
-<header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">A</span><span>AURA <b>LIVE</b></span></a><nav><a href="index.html">مباريات اليوم</a><a class="active" href="watch.html">البث المباشر</a></nav><span class="live-pill"><i></i> البث</span></header>
-<main class="container"><section class="hero compact"><div><p class="eyebrow">AURA LIVE · المشاهدة</p><h1>البث المباشر</h1><p class="muted">صفحة مشاهدة المباراة المختارة.</p></div><a class="back-link" href="index.html">← العودة للمباريات</a></section><section class="player-card"><div class="player"><div class="play-icon">▶</div><h2>البث غير متصل حاليًا</h2><p>سيظهر الفيديو هنا بعد إضافة مصدر بث مرخّص.</p><span class="player-tag">مشغل البث</span></div><div class="match-info"><div><span class="muted small">المباراة المختارة</span><strong id="selectedMatch">اختر مباراة من صفحة مباريات اليوم</strong></div><span class="status upcoming" id="selectedStatus">بانتظار البث</span></div></section><div class="below-player"><div><h2>تفاصيل المباراة</h2><p class="muted" id="selectedLeague">ارجع إلى مباريات اليوم واختر المباراة التي تريدها.</p></div><a class="button" href="index.html">مباريات اليوم</a></div><p class="notice">هذه الصفحة لا توفر بث فيديو تلقائيًا؛ يجب إضافة مصدر فيديو تملك حق بثه أو ترخيص عرضه.</p></main><footer>© <span id="year"></span> AURA LIVE</footer>
-<script>document.getElementById('year').textContent=new Date().getFullYear();const q=new URLSearchParams(location.search);const h=q.get('home'),a=q.get('away');if(h&&a)document.getElementById('selectedMatch').textContent=h+' × '+a;if(q.get('league'))document.getElementById('selectedLeague').textContent=q.get('league');if(q.get('status'))document.getElementById('selectedStatus').textContent=q.get('status');</script></body></html>
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AURA LIVE | صفحة البث المباشر</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html">
+        <span class="brand-badge"></span>
+        <span>AURA LIVE</span>
+      </a>
+      <nav class="nav">
+        <a href="./index.html">مباريات اليوم</a>
+        <a class="active" href="./watch.html">البث المباشر</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1 id="watch-title">صفحة البث المباشر</h1>
+      <p id="watch-meta">حاوية مشغل جاهزة للربط بمصدر بث مرخّص.</p>
+    </section>
+
+    <section class="player-shell">
+      <div id="licensed-player-slot" class="player-box">
+        <strong>لم يتم ربط مصدر بث مرخّص بعد</strong>
+        <span style="color:var(--muted)">هذا الموقع لا يوفّر بثًا تلقائيًا؛ أضف رابط التضمين المرخّص في <code>app.js</code> عند توفره.</span>
+      </div>
+      <div class="notice">
+        للحفاظ على أي صفحة بث قديمة في مستودعك، يمكنك ربطها مباشرة من <code>matches.json</code> عبر حقل <code>watch_url</code>.
+      </div>
+    </section>
+  </main>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
