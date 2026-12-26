@@ -1,0 +1,9 @@
+ضع صور شعارات الأندية (PNG أو SVG أو WEBP) داخل هذا المجلد بنفس الأسماء الموجودة في matches.json، مثل:
+- al-nassr.png (النصر)
+- al-hilal.png (الهلال)
+- arsenal.png (أرسنال)
+- liverpool.png (ليفربول)
+- real-madrid.png (ريال مدريد)
+- barcelona.png (برشلونة)
+
+ملاحظة: يمكنك أيضًا وضع رابط صورة مباشر (https://...) داخل حقل logo في ملف matches.json بدلًا من المسار المحلي.

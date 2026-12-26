@@ -1,0 +1,59 @@
+[
+  {
+    "league": "saudi",
+    "leagueName": "دوري روشن السعودي",
+    "country": "السعودية",
+    "date": "2026-12-26T20:00:00+03:00",
+    "venue": "ملعب الأول بارك",
+    "status": "LIVE",
+    "elapsed": 62,
+    "home": {
+      "name": "النصر",
+      "logo": "logos/al-nassr.png",
+      "goals": 2
+    },
+    "away": {
+      "name": "الهلال",
+      "logo": "logos/al-hilal.png",
+      "goals": 1
+    }
+  },
+  {
+    "league": "england",
+    "leagueName": "الدوري الإنجليزي الممتاز",
+    "country": "إنجلترا",
+    "date": "2026-12-26T22:30:00+03:00",
+    "venue": "ملعب الإمارات",
+    "status": "NS",
+    "elapsed": null,
+    "home": {
+      "name": "أرسنال",
+      "logo": "logos/arsenal.png",
+      "goals": null
+    },
+    "away": {
+      "name": "ليفربول",
+      "logo": "logos/liverpool.png",
+      "goals": null
+    }
+  },
+  {
+    "league": "spain",
+    "leagueName": "الدوري الإسباني",
+    "country": "إسبانيا",
+    "date": "2026-12-26T18:00:00+03:00",
+    "venue": "سانتياغو برنابيو",
+    "status": "FT",
+    "elapsed": 90,
+    "home": {
+      "name": "ريال مدريد",
+      "logo": "logos/real-madrid.png",
+      "goals": 3
+    },
+    "away": {
+      "name": "برشلونة",
+      "logo": "logos/barcelona.png",
+      "goals": 2
+    }
+  }
+]
