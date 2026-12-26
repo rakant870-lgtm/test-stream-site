@@ -9,12 +9,12 @@
     "elapsed": 62,
     "home": {
       "name": "النصر",
-      "logo": "logos/al-nassr.png",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/9/9b/Nassr_FC_Logo.svg/250px-Nassr_FC_Logo.svg.png",
       "goals": 2
     },
     "away": {
       "name": "الهلال",
-      "logo": "logos/al-hilal.png",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Al_Hilal_SFC_Logo.svg/250px-Al_Hilal_SFC_Logo.svg.png",
       "goals": 1
     }
   },
@@ -28,12 +28,12 @@
     "elapsed": null,
     "home": {
       "name": "أرسنال",
-      "logo": "logos/arsenal.png",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/5/53/Arsenal_FC.svg/250px-Arsenal_FC.svg.png",
       "goals": null
     },
     "away": {
       "name": "ليفربول",
-      "logo": "logos/liverpool.png",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/0/0c/Liverpool_FC.svg/250px-Liverpool_FC.svg.png",
       "goals": null
     }
   },
@@ -47,12 +47,12 @@
     "elapsed": 90,
     "home": {
       "name": "ريال مدريد",
-      "logo": "logos/real-madrid.png",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/5/56/Real_Madrid_CF.svg/250px-Real_Madrid_CF.svg.png",
       "goals": 3
     },
     "away": {
       "name": "برشلونة",
-      "logo": "logos/barcelona.png",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/4/47/FC_Barcelona_%28crest%29.svg/250px-FC_Barcelona_%28crest%29.svg.png",
       "goals": 2
     }
   }
