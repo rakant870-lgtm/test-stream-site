@@ -1,59 +1,40 @@
 [
   {
-    "league": "saudi",
-    "leagueName": "دوري روشن السعودي",
-    "country": "السعودية",
-    "date": "2026-12-26T20:00:00+03:00",
-    "venue": "ملعب الأول بارك",
+    "league": "england",
+    "leagueName": "الدوري الإنجليزي الممتاز",
+    "country": "إنجلترا",
+    "date": "2026-12-26T20:30:00+03:00",
+    "venue": "ملعب MKM",
     "status": "LIVE",
-    "elapsed": 62,
+    "elapsed": 11,
     "home": {
-      "name": "النصر",
-      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/9/9b/Nassr_FC_Logo.svg/250px-Nassr_FC_Logo.svg.png",
-      "goals": 2
+      "name": "هال سيتي",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/5/54/Hull_City_A.F.C._logo.svg/250px-Hull_City_A.F.C._logo.svg.png",
+      "goals": 0
     },
     "away": {
-      "name": "الهلال",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Al_Hilal_SFC_Logo.svg/250px-Al_Hilal_SFC_Logo.svg.png",
-      "goals": 11111
+      "name": "ليفربول",
+      "logo": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/nGfV05dipbAc7zzojivKew_500x500.png",
+      "goals": 0
     }
   },
   {
     "league": "england",
     "leagueName": "الدوري الإنجليزي الممتاز",
     "country": "إنجلترا",
-    "date": "2026-12-26T22:30:00+03:00",
-    "venue": "ملعب الإمارات",
+    "date": "2026-12-26T23:00:00+03:00",
+    "venue": "سانت جيمس بارك",
     "status": "NS",
     "elapsed": null,
     "home": {
-      "name": "أرسنال",
-      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/5/53/Arsenal_FC.svg/250px-Arsenal_FC.svg.png",
+      "name": "نيوكاسل",
+      "logo": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/l1n7FPm1c7wJ99_x1z1_tw_500x500.png",
       "goals": null
     },
     "away": {
-      "name": "ليفربول",
-      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/0/0c/Liverpool_FC.svg/250px-Liverpool_FC.svg.png",
+      "name": "مانشستر سيتي",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/e/eb/Manchester_City_FC_badge.svg/250px-Manchester_City_FC_badge.svg.png",
       "goals": null
-    }
-  },
-  {
-    "league": "spain",
-    "leagueName": "الدوري الإسباني",
-    "country": "إسبانيا",
-    "date": "2026-12-26T18:00:00+03:00",
-    "venue": "سانتياغو برنابيو",
-    "status": "FT",
-    "elapsed": 90,
-    "home": {
-      "name": "ريال مدريد",
-      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/5/56/Real_Madrid_CF.svg/250px-Real_Madrid_CF.svg.png",
-      "goals": 3
-    },
-    "away": {
-      "name": "برشلونة",
-      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/4/47/FC_Barcelona_%28crest%29.svg/250px-FC_Barcelona_%28crest%29.svg.png",
-      "goals": 2
     }
   }
 ]
